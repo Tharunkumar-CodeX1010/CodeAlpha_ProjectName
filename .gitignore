@@ -1,0 +1,4 @@
+# Project Management Tool is a separate embedded repository
+# (its own checkout of this repo lives at Project Management Tool/.git).
+# Keep it out of the parent working tree to avoid nested-repo issues.
+Project Management Tool/
